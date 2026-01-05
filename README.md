@@ -1,13 +1,15 @@
 # README
 
-The Atelier app is a showcase/portfolio and webshop. It is intentially subtle and unobtrusive. 
+The __Atelier__ app is a showcase/portfolio and webshop. It is intentially subtle and unobtrusive. 
 
 
-Tech specs:
+## Tech specs:
 
 * Ruby version 3.4.6
 
-* Rails 8.0
+* Rails 8.1
+
+* Tailwind CSS
 
 <!--* System dependencies
 
